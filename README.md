@@ -5,7 +5,7 @@ Official Homebrew tap for [Loon](https://loon.pab.dev) — local-first visual cu
 ## Install `loon` CLI & MCP Server
 
 ```bash
-brew install paul-bokelman/tap/loon
+brew install getloon/tap/loon
 ```
 
 Verify installation:
