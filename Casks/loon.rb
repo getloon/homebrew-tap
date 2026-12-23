@@ -1,6 +1,6 @@
 cask "loon" do
-  version "1.1.0"
-  sha256 "b7e2baf1b884002cd776964f6146ce9bd486fe5de7830963f5a2f6c90d02bff7"
+  version "1.2.0"
+  sha256 "362b0b5ecfbe424c08beaff02ae59dfa9a04b2d73c20ce48532386e74543ace6"
 
   url "https://loon.pab.dev/releases/Loon-#{version}-macos.zip"
   name "Loon"
