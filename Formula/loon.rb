@@ -1,8 +1,8 @@
 class Loon < Formula
   desc "Local CLI and MCP server for Loon — expose visual moodboards and taste briefs to AI agents"
   homepage "https://loon.pab.dev/mcp"
-  url "https://loon.pab.dev/releases/loon-mcp-1.1.0.tgz"
-  sha256 "252944a516a6d20ca991ca3421f0d13c2a3e20f10674203605a18ddec063619f"
+  url "https://loon.pab.dev/releases/loon-mcp-1.1.1.tgz"
+  sha256 "42516417023f4ba95b7631dfa2bfcbb386a0f44c30d98c3eed769f4e373cbc68"
   license "MIT"
 
   depends_on "node"
